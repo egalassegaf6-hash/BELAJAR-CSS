@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar CSS SELECTOR</title>
+
+    <style>
+        * {
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+            color: blue;
+        }
+
+        section {
+            background-color: antiquewhite;
+            padding: 20px;
+        }
+
+        section p {
+            color: green;
+        }
+
+        .btn-red {
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        h2,
+        p {
+            text-align: center;
+        }
+
+        /* btn buy and sel */
+        .btn-wrap .btn-buy {
+            padding: 10px 20px;
+            cursor: pointer;
+            margin-right: 20px;
+            border: 2px solid black;
+        }
+
+        .btn-wrap .btn-sell {
+            padding: 10px 20px;
+            cursor: pointer;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- CONTOH CSS SELEKTOR -->
+    <h1>Belajar CSS SELECTOR</h1>
+    <section>
+        <h2>CSS Selector</h2>
+        <p>CSS Selector adalah pola yang digunakan untuk memilih elemen HTML yang ingin kita beri gaya (style) dengan
+            CSS. Dengan menggunakan CSS Selector, kita dapat menentukan elemen mana yang akan dipengaruhi oleh aturan
+            CSS yang kita buat.</p>
+        <p>Ubah warna saya menjadi hijau</p>
+        <button class="btn-red">Ubah saya jadi warna merah</button>
+    </section>
+
+    <!-- Belajar box model -->
+    <section>
+        <h2>BOX MODEL</h2>
+
+        <div class="btn-wrap">
+            <button class="btn-buy">Beli</button>
+            <button class="btn-sell">Jual</button>
+        </div>
+    </section>
+
+    <p>Pindah untuk belajar berikutnya ke <a href="index2.html">sesi 2</a></p>
+
+</body>
+
+</html>

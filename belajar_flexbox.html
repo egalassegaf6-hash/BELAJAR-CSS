@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Flexbox</title>
+
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 40px;
+            background-color: tomato;
+        }
+
+        .logo h1 {
+            color: white;
+        }
+
+        .navigasi ul {
+            list-style-type: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        .navigasi ul li a {
+            text-decoration: none;
+            color: white;
+            cursor: pointer;
+        }
+
+        .parent-flex {
+            display: flex;
+            gap: 20px;
+            background-color: lightblue;
+            margin-top: 10px;
+            padding: 20px;
+
+            flex-wrap: wrap;
+
+
+        }
+
+        .parent-flex .child {
+            background-color: lightcoral;
+            padding: 20px;
+            color: white;
+            width: 100px;
+            height: 100px;
+        }
+
+        .parent-flex-2 {
+            display: flex;
+            gap: 20px;
+            background-color: lightblue;
+            margin-top: 10px;
+            padding: 20px;
+
+            justify-content: space-evenly;
+
+
+        }
+
+        .parent-flex-2 .child {
+            background-color: lightcoral;
+            padding: 20px;
+            color: white;
+            width: 100px;
+            height: 100px;
+
+        }
+    </style>
+</head>
+<!-- Membuat Navbar -->
+<header class="navbar">
+    <div class="logo">
+        <h1>EgalDev</h1>
+    </div>
+
+    <nav class="navigasi">
+        <ul>
+            <li><a href="#Home">Beranda</a></li>
+            <li><a href="#produk">Produk</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- CONTOH FLEXBOX -->
+<h3>CONTOH FLEXBOX CONTAINER</h3>
+<div class="parent-flex">
+    <div class="child flex-1">Child 1</div>
+    <div class="child flex-2">Child 2</div>
+    <div class="child flex-3">Child 3</div>
+    <div class="child flex-4">Child 3</div>
+    <div class="child flex-5">Child 3</div>
+    <div class="child flex-6">Child 3</div>
+    <div class="child flex-7">Child 3</div>
+    <div class="child flex-8">Child 3</div>
+    <div class="child flex-9">Child 3</div>
+    <div class="child flex-10">Child 3</div>
+    <div class="child flex-11">Child 3</div>
+    <div class="child flex-12">Child 3</div>
+    <div class="child flex-13">Child 3</div>
+    <div class="child flex-14">Child 3</div>
+</div>
+
+<!-- CONTOH flexbox justify content -->
+<div class="parent-flex-2">
+    <div class="child flex-1">Child 1</div>
+    <div class="child flex-2">Child 2</div>
+    <div class="child flex-3">Child 3</div>
+</div>
+
+<body>
+
+</body>
+
+</html>
