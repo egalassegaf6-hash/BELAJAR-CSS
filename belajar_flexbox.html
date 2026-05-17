@@ -7,6 +7,10 @@
     <title>Belajar Flexbox</title>
 
     <style>
+        body {
+            height: 8000vh;
+        }
+
         * {
             padding: 0;
             margin: 0;
@@ -76,6 +80,22 @@
             height: 100px;
 
         }
+
+        .parent-flex-3 {
+            margin-top: 20px;
+            background-color: lightblue;
+            padding: 20px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .parent-flex-3>div {
+            width: 100px;
+            height: 100px;
+            padding: 20px;
+            background-color: tomato;
+            color: white;
+        }
     </style>
 </head>
 <!-- Membuat Navbar -->
@@ -117,6 +137,14 @@
     <div class="child flex-1">Child 1</div>
     <div class="child flex-2">Child 2</div>
     <div class="child flex-3">Child 3</div>
+</div>
+
+<!-- CONTOH ELEMENT FLEX ORDER PROPERTY -->
+<div class="parent-flex-3">
+    <div style="order: 4">1</div>
+    <div style="order: 1">2</div>
+    <div style="order: 3">3</div>
+    <div style="order: 2">4</div>
 </div>
 
 <body>
